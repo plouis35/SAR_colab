@@ -1,0 +1,5 @@
+#!/bin/bash
+set -e
+DEST="${NB_PYTHON_PREFIX}/share/jupyter/lab/settings"
+mkdir -p "$DEST"
+cp "$(dirname "$0")/overrides.json" "$DEST/"
