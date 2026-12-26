@@ -1,0 +1,60 @@
+{
+ "latitude": 48.117,
+ "longitude": -1.678,
+ "timezone": "Europe/Paris",
+ "min_altitude": 30.0,
+ "min_azimuth": 20.0,
+ "max_azimuth": 220.0,
+ "sun_limit": -12,
+ "min_moon_distance": 15.0,
+ "seeing": 3.0,
+ "meridian_margin": 12.0,
+ "setup_time": 5.0,
+ "telescope": "Maksutov 127",
+ "spectrograph": "StarEx 2400 tt/mm (HR)",
+ "target_types": [
+  "Cibles perso"
+ ],
+ "max_magnitude": 6.0,
+ "min_snr_scope": "l'image finale",
+ "max_block_minutes": 90.0,
+ "sort_order": "les plus en retard",
+ "min_age_months": 0.0,
+ "max_auto_targets": 20.0,
+ "urgent_only": false,
+ "reference": "Choix automatique",
+ "reference_classes": [
+  "A"
+ ],
+ "reference_max_magnitude": 6.5,
+ "reference_max_reddening": 0.1,
+ "exclude_peculiar": true,
+ "max_airmass_gap": 0.3,
+ "park_mount": true,
+ "shutdown_computer": true,
+ "script_folder": "/home/stellarmate/.config/ccdciel/",
+ "spectrograph_settings": {
+  "DADOS 200 tt/mm (BR)": {
+   "dispersion": 1.2,
+   "efficiency": 10.0,
+   "read_noise": 2.0,
+   "slit_width": 25.0,
+   "min_snr": 100.0,
+   "goal_snr": 100.0,
+   "max_exposure": 600.0
+  },
+  "StarEx 2400 tt/mm (HR)": {
+   "dispersion": 0.076,
+   "efficiency": 12.4,
+   "read_noise": 1.5,
+   "slit_width": 23.0,
+   "min_snr": 10.0,
+   "goal_snr": 100.0,
+   "max_exposure": 600.0
+  }
+ },
+ "measurements": {
+  "DADOS 200 tt/mm (BR)": [],
+  "StarEx 2400 tt/mm (HR)": []
+ }
+}
